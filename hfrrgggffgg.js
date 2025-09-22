@@ -34,6 +34,152 @@ function isCompletedForPeriod(today, periodStart) {
 isCompletedForPeriod(today, periodStart)
 
 
+const [purchaseLogs, setPurchaseLogs] = useState([])
+
+const FetchRawMaterialPurchaseLogs = async () => {
+    const res = await fetch("http://10.0.0.45:5000/api/raw-materials/purchase-logs", {
+        method: 'GET',
+        headers: {
+            
+            
+        },
+        credentials: 'include'
+    }
+    
+    const data = res.json()
+    
+    setPurchaseLogs(data.purchase_logs)
+}
+
+
+
+const CreateRawMaterialPurchaseLogs = async () => {
+    const payload = {
+        
+    }
+    const res = await fetch("http://10.0.0.45:5000/api/raw-materials/purchase-logs", {
+        method: 'POST',
+        headers: {
+            
+            
+        },
+        credentials: 'include',
+        body: "",
+    })
+    
+    const data = res.json()
+    
+    // set logs state to data
+}
+
+const [purchaseLogs, setPurchaseLogs] = useState([])
+
+const FetchSpecimenPurchaseLogs = async () => {
+    const res = await fetch("http://10.0.0.45:5000/api/specimen/purchase-logs", {
+        method: 'GET',
+        headers: {
+            
+            
+        },
+        credentials: 'include'
+    })
+    
+    const data = res.json()
+    
+    setPurchaseLogs(data.purchase_logs)
+}
+
+const CreateSpecimenPurchaseLogs = async () => {
+    const payload = {
+        
+    }
+    const res = await fetch("http://10.0.0.45:5000/api/specimen/purchase-logs", {
+        method: 'POST',
+        headers: {
+            
+            
+        },
+        credentials: 'include',
+        body: "",
+    })
+    
+    const data = res.json()
+    
+    // set logs state to data
+}
+
+
+const FetchRawMaterialPurchaseLogReceipts = async () => {
+    const res = await fetch("http://10.0.0.45:5000/api/raw-materials/purchase-logs/receipts", {
+        method: 'GET',
+        headers: {
+            
+            
+        },
+        credentials: 'include'
+    })
+    
+    const data = res.json()
+    
+    // set logs state to data
+}
+
+
+
+const CreateRawMaterialPurchaseLogReceipts = async () => {
+    const payload = {
+        
+    }
+    const res = await fetch("http://10.0.0.45:5000/api/raw-materials/purchase-logs/receipts", {
+        method: 'POST',
+        headers: {
+            
+            
+        },
+        credentials: 'include',
+        body: "",
+    })
+    
+    const data = res.json()
+    
+    // set logs state to data
+}
+
+const [purchaseLogReceipts, setPurchaseLogReceipts] = useState([])
+
+const FetchSpecimenPurchaseLogReceipts = async () => {
+    const res = await fetch("http://10.0.0.45:5000/api/specimen/purchase-logs/receipts", {
+        method: 'GET',
+        headers: {
+            
+            
+        },
+        credentials: 'include'
+    })
+    
+    const data = res.json()
+    
+    setPurchaseLogReceipts(data.purchase_logs)
+}
+
+const CreateSpecimenPurchaseLogReceipts = async () => {
+    const payload = {
+        
+    }
+    const res = await fetch("http://10.0.0.45:5000/api/specimen/purchase-logs/receipts", {
+        method: 'POST',
+        headers: {
+            
+            
+        },
+        credentials: 'include',
+        body: "",
+    })
+    
+    const data = res.json()
+    
+    // set logs state to data
+}
 const FetchRawMaterialPurchaseLogs = async () => {
     const res = await fetch("http://10.0.0.45:5000/api/raw-materials/purchase-logs", {
         method: 'GET',
